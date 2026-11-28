@@ -1179,10 +1179,10 @@ function updateRoomImage() {
         const hour = new Date().getHours();
         let image = "kolejky_ruzne/vanoce/kolej.png";
 
-        if (hour >= 6 && hour < 8) image = "kolejky_ruzne/vanoce/kolej_vychod.png";
-        else if (hour >= 18 && hour < 19) image = "kolejky_ruzne/vanoce/kolej_zapad.png";
-        else if (hour >= 19 || hour < 0) image = "kolejky_ruzne/vanoce/kolej_vecer.png";
-        else if (hour >= 0 && hour < 6) image = "kolejky_ruzne/vanoce/kolej_noc.png";
+        if (hour >= 7 && hour < 8) image = "kolejky_ruzne/vanoce/kolej_vychod.png";
+        else if (hour >= 16 && hour < 17) image = "kolejky_ruzne/vanoce/kolej_zapad.png";
+        else if (hour >= 17 || hour < 0) image = "kolejky_ruzne/vanoce/kolej_vecer.png";
+        else if (hour >= 0 && hour < 7) image = "kolejky_ruzne/vanoce/kolej_noc.png";
 
         if (img.getAttribute('src') !== image) {
             img.src = image;
